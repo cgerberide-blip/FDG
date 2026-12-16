@@ -4,9 +4,9 @@
     "jackpotMillions": 3.0
   },
   "euromillions": {
-    "date": "2026-12-15",
-    "jackpotMillions": 17.0
+    "date": "2026-12-18",
+    "jackpotMillions": 28.0
   },
-  "updatedAt": "2026-12-15T15:44:59.772383+00:00",
+  "updatedAt": "2026-12-16T07:30:09.106816+00:00",
   "source": "fdj"
 }
