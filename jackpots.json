@@ -1,12 +1,12 @@
 {
   "loto": {
-    "date": "2026-12-28",
-    "jackpotMillions": 3.0
+    "date": "2026-12-30",
+    "jackpotMillions": 4.0
   },
   "euromillions": {
     "date": "2026-12-29",
     "jackpotMillions": 17.0
   },
-  "updatedAt": "2026-12-28T10:59:11.481640+00:00",
+  "updatedAt": "2026-12-28T21:26:12.461721+00:00",
   "source": "fdj"
 }
